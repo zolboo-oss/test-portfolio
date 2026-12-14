@@ -1,10 +1,12 @@
 import {HashRouter, Routes, Route} from 'react-router-dom'
-import Home from "./pages/home"
+import Home from "./pages/Home"
 import Resume from "./pages/Resume"
 import Work from "./pages/Work"
 import AboutMe from "./pages/AboutMe"
-import Header from "./components/header"
+import Header from "./components/Header"
+import Footer from "./components/Footer"
 import "./index.css"
+
 function App() {
   return (
     <HashRouter>
@@ -15,6 +17,7 @@ function App() {
         <Route path="/work" element={<Work />} />
         <Route path="/about" element={<AboutMe />} />
       </Routes>
+      <Footer />
     </HashRouter>
   )
 }
